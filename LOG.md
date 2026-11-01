@@ -5,5 +5,10 @@
 - Did: Colab works, installed uproot 5.7.7, awkward 2.14.0, numpy 2.1.3 (versions checked with __version__)
 - Did: ran opendata_workshop_sanity_check notebook (saved my own copy in Drive), all cells ran
 - Did: episodes 1-3 of "Finding and exploring datasets" (DOI of record 30521 found in "Cite as" line, portal search, collision vs Monte Carlo, dataset names, generator parameters on MC record 35767)
-- Problem: none yet
-- Next: 2011 CSV warm-up (record 545): compute dimuon mass and compare with the M column
+- Did: 2011 CSV warm-up (record 545, 10000 events): computed the dimuon mass myself from E, px, py, pz and compared with the M column. First rows agree to ~1e-4; largest difference over all events is 0.829 GeV
+- Problem: first tried math.pow / math.sqrt, which fail on whole columns; switched to ** and np.sqrt
+- Did: event display, 4lepton.ig, muons found in 3 events:
+  - Run_178424 / Event_666626491: tracker 4, stand-alone 4, global 4
+  - Run_193575 / Event_400912970: tracker 2, stand-alone 1, no global muons listed
+  - Run_195099 / Event_137440354: tracker 5, stand-alone 2, global 2
+- Next: record 12341 in Python (download, open with uproot, read first million events)
