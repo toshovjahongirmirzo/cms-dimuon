@@ -11,4 +11,10 @@
   - Run_178424 / Event_666626491: tracker 4, stand-alone 4, global 4
   - Run_193575 / Event_400912970: tracker 2, stand-alone 1, no global muons listed
   - Run_195099 / Event_137440354: tracker 5, stand-alone 2, global 2
-- Next: record 12341 in Python (download, open with uproot, read first million events)
+
+## Nov 3
+- Did: started record 12341 (Run2012BC_DoubleMuParked_Muons.root, 2.1 GB)
+- Problem: wget inside Colab was very slow; uproot reading the file over https from Colab failed with FSTimeoutError; Google Drive has not enough free space for the file
+- Decision: download the file on my Mac (fast) and run uproot in a local JupyterLab instead of Colab
+- Status: download to Mac in progress
+- Next: open the file with uproot and read the first million events
