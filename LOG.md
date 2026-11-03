@@ -13,8 +13,7 @@
   - Run_195099 / Event_137440354: tracker 5, stand-alone 2, global 2
 
 ## Nov 3
-- Did: started record 12341 (Run2012BC_DoubleMuParked_Muons.root, 2.1 GB)
-- Problem: wget inside Colab was very slow; uproot reading the file over https from Colab failed with FSTimeoutError; Google Drive has not enough free space for the file
-- Decision: download the file on my Mac (fast) and run uproot in a local JupyterLab instead of Colab
-- Status: download to Mac in progress
-- Next: open the file with uproot and read the first million events
+- Did: record 12341: opened with uproot, 61540413 events, 6 variables as listed on the record page; read first 100k events in 6.7 s, first 1M events [seconds] 
+- Problem: Colab download and uproot over https timed out; Drive full; python.org Python needed SSL_CERT_FILE=certifi.where(); the /record/12341/files/ address ignores range requests (status 200)
+- Fix: run local JupyterLab (venv in ~/cms) and read remotely from the /eos/opendata/... address, which supports range requests (206)
+- Next: weeks 2-3 task A; full file download still unfinished (not needed for week 1)
