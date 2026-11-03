@@ -13,7 +13,7 @@
   - Run_195099 / Event_137440354: tracker 5, stand-alone 2, global 2
 
 ## Nov 3
-- Did: record 12341: opened with uproot, 61540413 events, 6 variables as listed on the record page; read first 100k events in 6.7 s, first 1M events [seconds] 
-- Problem: Colab download and uproot over https timed out; Drive full; python.org Python needed SSL_CERT_FILE=certifi.where(); the /record/12341/files/ address ignores range requests (status 200)
-- Fix: run local JupyterLab (venv in ~/cms) and read remotely from the /eos/opendata/... address, which supports range requests (206)
-- Next: weeks 2-3 task A; full file download still unfinished (not needed for week 1)
+- Did: record 12341 opened with uproot: 61540413 events, 6 variables as listed on the record page (nMuon, Muon_pt, Muon_eta, Muon_phi, Muon_mass, Muon_charge); read the first 100k events in 6.7 s and the first 1,000,000 events in 42.7 s
+- Problem: Colab download and uproot over https timed out; Google Drive had no space; python.org Python needed SSL_CERT_FILE=certifi.where(); the /record/12341/files/ address ignores range requests (status 200)
+- Fix: local JupyterLab (venv in ~/cms) reading remotely from the /eos/opendata/... address, which supports range requests (206)
+- Next: Task A (weeks 2-3); the full file is not downloaded yet
