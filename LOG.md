@@ -17,3 +17,10 @@
 - Problem: Colab download and uproot over https timed out; Google Drive had no space; python.org Python needed SSL_CERT_FILE=certifi.where(); the /record/12341/files/ address ignores range requests (status 200)
 - Fix: local JupyterLab (venv in ~/cms) reading remotely from the /eos/opendata/... address, which supports range requests (206)
 - Next: Task A (weeks 2-3); the full file is not downloaded yet
+
+## Nov 7
+- Did: pair selection on the first 1,000,000 events of record 12341:
+  - exactly two muons: 489,473 (48.9%)
+  - of those, opposite charge: 371,508 (75.9% of the two-muon events)
+  - same charge: 117,965
+- Next: compute the dimuon mass of each pair with both formulas (from components, and from pt, eta, phi) and compare them; then histogram and plot
